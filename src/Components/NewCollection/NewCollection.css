@@ -1,0 +1,82 @@
+
+ .new-collection {
+  width: 100%;
+  max-width: 1000px;  /* constrain total width */
+  margin: 50px auto;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.new-collection h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #171717;
+  margin-bottom: 10px;
+}
+
+.new-collection hr {
+  width: 80px;
+  height: 3px;
+  background: #252525;
+  border: none;
+  border-radius: 2px;
+  margin: 20px auto 40px auto;
+}
+
+/* Grid for 4 items per row */
+.collections {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  justify-items: center;
+}
+
+/* Each product card */
+.collections .item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 220px;           /* fixed card width */
+}
+
+/* Product image */
+.collections .item img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+/* Product name */
+.collections .item p {
+  margin: 4px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+/* New price and old price */
+.collections .item .price-new {
+  font-weight: 600;
+  color: #ff5a5a;
+}
+
+.collections .item .price-old {
+  text-decoration: line-through;
+  color: #888;
+  font-size: 14px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .collections {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .collections {
+    grid-template-columns: 1fr;
+  }
+}

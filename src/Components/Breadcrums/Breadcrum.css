@@ -1,0 +1,26 @@
+.breadcrum {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #555;
+  margin: 20px 80px;
+  font-family: Arial, sans-serif;
+}
+
+.breadcrum img {
+  width: 12px;
+  height: 12px;
+  object-fit: contain;
+  opacity: 0.6;
+}
+
+.breadcrum span {
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.breadcrum span:hover {
+  color: #2563eb; /* blue on hover */
+}
